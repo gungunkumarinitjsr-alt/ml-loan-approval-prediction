@@ -8,24 +8,6 @@ An end-to-end Machine Learning web application built using **Python**, **Scikit-
 - Trained Logistic Regression model
 - Interactive web UI built with Streamlit
 
-## 🚀 How to Run Locally
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/vikas-m-sharma/loan_approval_ml_project.git
-   cd loan_approval_ml_project
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the Streamlit application:**
-   ```bash
-   streamlit run app.py
-   ```
-
 ## 📂 Project Structure
 ```text
 ├── app.py                         # Streamlit web app
